@@ -1,0 +1,63 @@
+{
+  "facts": {
+    "source": "template",
+    "month": "August 2018",
+    "revenue": 985492,
+    "revenue_mom_pct": -4.1,
+    "orders": 6351,
+    "aov": 155.17,
+    "nov_dec_drop_pct": -26.9,
+    "drop_from_orders_pct": 89,
+    "dec_vs_trend_pct": 1.5,
+    "nov_vs_trend_pct": 47.2,
+    "black_friday_multiple": 6.1,
+    "on_time_pct": 91.9,
+    "late_review": 1.73,
+    "on_time_review": 4.3,
+    "repeat_180_pct": 2.0,
+    "ab_lift_pp": -0.16,
+    "ab_p": 0.19
+  },
+  "abtest": {
+    "rows_raw": 294478,
+    "mismatched": 3893,
+    "duplicate_users": 1,
+    "rows_clean": 290584,
+    "control_rate": 0.1203863045004612,
+    "treatment_rate": 0.11880806551510564,
+    "lift_pp": -0.15782389853555567,
+    "rel_lift_pct": -1.3109788458948057,
+    "z": -1.3109241984234394,
+    "p_value": 0.18988337448195103,
+    "ci_low_pp": -0.3937903604443846,
+    "ci_high_pp": 0.07814256337327326,
+    "mde_pp": 0.3372865507661895,
+    "n_control": 145274,
+    "n_treatment": 145310,
+    "srm_p": 0.9467543681597944,
+    "decision": "Do not launch: no significant difference (CI -0.39 to +0.08 pp); the test could only detect \u2265 0.34 pp."
+  },
+  "decomposition": {
+    "revenue_change_pct": -26.902682604505955,
+    "orders_share": 0.8911185900487636,
+    "aov_share": 0.10888140995123576,
+    "orders_change_pct": -24.365482233502533,
+    "aov_change_pct": -3.3545535106555113
+  },
+  "spike": {
+    "median_day": 28705.480000000003,
+    "spike_days": [
+      "2017-11-24",
+      "2017-11-25"
+    ],
+    "excess_revenue": 188450.7599999998,
+    "peak_day": "2017-11-24",
+    "peak_multiple": 6.102613856308963
+  },
+  "trend": {
+    "expected_before": 783598.8873333365,
+    "expected_after": 830282.9641904801,
+    "before_vs_trend_pct": 47.188085466151364,
+    "after_vs_trend_pct": 1.5410801330842494
+  }
+}
